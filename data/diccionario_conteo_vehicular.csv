@@ -1,0 +1,20 @@
+Campo,Descripción,Tipo,Valores
+fecha_conteo,Fecha (AAAA-MM-DD) en la cual se realiza el conteo vehicular,date,
+dia_conteo,dia del mes del conteo,integer,
+mes_conteo,mes del conteo,integer,
+anio_conteo,año del conteo,integer,
+ubicacion_conteo,Ubicación dentro de la Ciudad del Buenos Aires del equipo que registró el vehículo,string,
+latitud_conteo,latitud de la ubicación del conteo,string,
+longitud_conteo,longitud de la ubicación del conteo,string,
+comuna_conteo,Comuna del conteo,string,
+cantidad_carriles_via_conteos,Cantidad de carriles captados por el conteo,integer,valor vacio indica sin datos respecto a la cantidad de carriles abarcados
+especificacion_via_conteos,Este campo diferencia el tipo de vía en el que se realiza el conteo,string,calle_avenida
+,,,Carriles exclusivos
+,,,Autopistas
+tipo_circulacion_via_conteos,Refiere a si la arteria sobre la cual se realiza el conteo es de mano única o doble,string,única
+,,,doble
+sentido_circulacion_conteo,Corresponde al sentido de circulación al que corresponde el conteo,string,este
+,,,oeste
+,,,norte
+,,,sur
+conteo_vehiculos,Cantidad de vehículos contabilizados,integer,
