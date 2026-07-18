@@ -1,0 +1,1621 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_f56defd2e7c9ac0b8ab35865ecfacb89 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_f56defd2e7c9ac0b8ab35865ecfacb89" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_f56defd2e7c9ac0b8ab35865ecfacb89 = L.map(
+                "map_f56defd2e7c9ac0b8ab35865ecfacb89",
+                {
+                    center: [-34.615, -58.44],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 12,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_0f4fb5f32617680a9f0469d533bf3ef9 = L.tileLayer(
+                "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 20,
+  "maxNativeZoom": 20,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"https://carto.com/attributions\"\u003eCARTO\u003c/a\u003e",
+  "subdomains": "abcd",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_0f4fb5f32617680a9f0469d533bf3ef9.addTo(map_f56defd2e7c9ac0b8ab35865ecfacb89);
+        
+    
+            var circle_marker_46c796f1118473e424fa898c71b765f7 = L.circleMarker(
+                [-34.578312, -58.459831],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 16.100011662129162, "stroke": true, "weight": 3}
+            ).addTo(map_f56defd2e7c9ac0b8ab35865ecfacb89);
+        
+    
+            circle_marker_46c796f1118473e424fa898c71b765f7.bindTooltip(
+                `<div>
+                     ALVAREZ THOMAS AV. 1294<br>1,401,246 vehículos
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_1573019abeb91c26a7e7ea802401824a = L.circleMarker(
+                [-34.565367, -58.453855],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.472311060581601, "stroke": true, "weight": 3}
+            ).addTo(map_f56defd2e7c9ac0b8ab35865ecfacb89);
+        
+    
+            circle_marker_1573019abeb91c26a7e7ea802401824a.bindTooltip(
+                `<div>
+                     CABILDO AV. 1716<br>650,344 vehículos
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_161d8aa34f2caae8107747dced4d3de5 = L.circleMarker(
+                [-34.619431, -58.391557],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_f56defd2e7c9ac0b8ab35865ecfacb89);
+        
+    
+            circle_marker_161d8aa34f2caae8107747dced4d3de5.bindTooltip(
+                `<div>
+                     ENTRE RIOS AV. 926<br>246,305 vehículos
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_d2dd8f1776b5bcd89e2a8ac8238bd6cf = L.circleMarker(
+                [-34.611145, -58.391718],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_f56defd2e7c9ac0b8ab35865ecfacb89);
+        
+    
+            circle_marker_d2dd8f1776b5bcd89e2a8ac8238bd6cf.bindTooltip(
+                `<div>
+                     ENTRE RIOS AV. 182<br>308,057 vehículos
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_5b1ee03b1dd4429844960ec0688093d8 = L.circleMarker(
+                [-34.599039, -58.383217],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_f56defd2e7c9ac0b8ab35865ecfacb89);
+        
+    
+            circle_marker_5b1ee03b1dd4429844960ec0688093d8.bindTooltip(
+                `<div>
+                     CORDOBA AV. 1147<br>147,108 vehículos
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_32c988c227c8290fa00d0687c1d886f0 = L.circleMarker(
+                [-34.599512, -58.392148],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_f56defd2e7c9ac0b8ab35865ecfacb89);
+        
+    
+            circle_marker_32c988c227c8290fa00d0687c1d886f0.bindTooltip(
+                `<div>
+                     CORDOBA AV. 1749<br>241,928 vehículos
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_e0492f81af7ad946339449592b38aafb = L.circleMarker(
+                [-34.59879, -58.402911],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_f56defd2e7c9ac0b8ab35865ecfacb89);
+        
+    
+            circle_marker_e0492f81af7ad946339449592b38aafb.bindTooltip(
+                `<div>
+                     CORDOBA AV. 2523<br>283,664 vehículos
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_0312df21ae6e06a284c2dced24fcd564 = L.circleMarker(
+                [-34.597969, -58.410998],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_f56defd2e7c9ac0b8ab35865ecfacb89);
+        
+    
+            circle_marker_0312df21ae6e06a284c2dced24fcd564.bindTooltip(
+                `<div>
+                     CORDOBA AV. 3143<br>240,987 vehículos
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_09bea31b20a6d67f9ebd0bca1404afa7 = L.circleMarker(
+                [-34.605973, -58.40571],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_f56defd2e7c9ac0b8ab35865ecfacb89);
+        
+    
+            circle_marker_09bea31b20a6d67f9ebd0bca1404afa7.bindTooltip(
+                `<div>
+                     PUEYRREDON AV. 367<br>331,024 vehículos
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_b541960ff72746693311c219a334d990 = L.circleMarker(
+                [-34.597847, -58.413685],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.61069055315834, "stroke": true, "weight": 3}
+            ).addTo(map_f56defd2e7c9ac0b8ab35865ecfacb89);
+        
+    
+            circle_marker_b541960ff72746693311c219a334d990.bindTooltip(
+                `<div>
+                     CORDOBA AV. 3329<br>488,320 vehículos
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_850774c2b0ab27018ef0d82415202b01 = L.circleMarker(
+                [-34.625953, -58.40283],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_f56defd2e7c9ac0b8ab35865ecfacb89);
+        
+    
+            circle_marker_850774c2b0ab27018ef0d82415202b01.bindTooltip(
+                `<div>
+                     AU 25 DE MAYO (AU10), SENTIDO CENTRO (ASCENDENTE), PK: 6+301<br>84,560 vehículos
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_c99d595ff22b991914edeab79c11ba2b = L.circleMarker(
+                [-34.601114, -58.392623],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_f56defd2e7c9ac0b8ab35865ecfacb89);
+        
+    
+            circle_marker_c99d595ff22b991914edeab79c11ba2b.bindTooltip(
+                `<div>
+                     CALLAO AV. 681<br>308,778 vehículos
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_65871dd0e72baa7191a715465ebfed08 = L.circleMarker(
+                [-34.583669, -58.418132],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_f56defd2e7c9ac0b8ab35865ecfacb89);
+        
+    
+            circle_marker_65871dd0e72baa7191a715465ebfed08.bindTooltip(
+                `<div>
+                     SANTA FE AV. 3889<br>358,568 vehículos
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_63d16b5bef40af7f5f2ada1bf1f606ae = L.circleMarker(
+                [-34.595676, -58.388215],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_f56defd2e7c9ac0b8ab35865ecfacb89);
+        
+    
+            circle_marker_63d16b5bef40af7f5f2ada1bf1f606ae.bindTooltip(
+                `<div>
+                     SANTA FE AV. 1483<br>242,526 vehículos
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_bbf347de39a5fe8a11b6d08f91fc199f = L.circleMarker(
+                [-34.591284, -58.392633],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_f56defd2e7c9ac0b8ab35865ecfacb89);
+        
+    
+            circle_marker_bbf347de39a5fe8a11b6d08f91fc199f.bindTooltip(
+                `<div>
+                     LAS HERAS GENERAL AV. 1870<br>250,936 vehículos
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_94e8ddffd7204f888655de2de6792b46 = L.circleMarker(
+                [-34.588012, -58.396535],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_f56defd2e7c9ac0b8ab35865ecfacb89);
+        
+    
+            circle_marker_94e8ddffd7204f888655de2de6792b46.bindTooltip(
+                `<div>
+                     LAS HERAS GENERAL AV. 2252<br>200,507 vehículos
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_7dd3aa4d3b0c17b2bb9d78cb03c14cac = L.circleMarker(
+                [-34.606096, -58.405942],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_f56defd2e7c9ac0b8ab35865ecfacb89);
+        
+    
+            circle_marker_7dd3aa4d3b0c17b2bb9d78cb03c14cac.bindTooltip(
+                `<div>
+                     PUEYRREDON AV. 350<br>392,250 vehículos
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_b95b4bb49c258645d1b6cc589046a34b = L.circleMarker(
+                [-34.597727, -58.417813],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_f56defd2e7c9ac0b8ab35865ecfacb89);
+        
+    
+            circle_marker_b95b4bb49c258645d1b6cc589046a34b.bindTooltip(
+                `<div>
+                     CORDOBA AV. 3647<br>433,844 vehículos
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_6683ba087cd02a0cb7f66e7bb29835f3 = L.circleMarker(
+                [-34.605181, -58.392133],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_f56defd2e7c9ac0b8ab35865ecfacb89);
+        
+    
+            circle_marker_6683ba087cd02a0cb7f66e7bb29835f3.bindTooltip(
+                `<div>
+                     CALLAO AV. 337<br>419,882 vehículos
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_8ac73753327d03b301e228b51425213c = L.circleMarker(
+                [-34.601207, -58.404705],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_f56defd2e7c9ac0b8ab35865ecfacb89);
+        
+    
+            circle_marker_8ac73753327d03b301e228b51425213c.bindTooltip(
+                `<div>
+                     PUEYRREDON AV. 768<br>270,580 vehículos
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_9af6387c14ea1e5ce2c9cf0f98d8f6d2 = L.circleMarker(
+                [-34.600218, -58.404389],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_f56defd2e7c9ac0b8ab35865ecfacb89);
+        
+    
+            circle_marker_9af6387c14ea1e5ce2c9cf0f98d8f6d2.bindTooltip(
+                `<div>
+                     PUEYRREDON AV. 870<br>265,748 vehículos
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_616cf9e05ae3a2a1ba5a5bf8f112d81c = L.circleMarker(
+                [-34.618311, -58.429075],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_f56defd2e7c9ac0b8ab35865ecfacb89);
+        
+    
+            circle_marker_616cf9e05ae3a2a1ba5a5bf8f112d81c.bindTooltip(
+                `<div>
+                     ROSARIO 21<br>379,473 vehículos
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_4251b9805f494540e43ec434b2894f60 = L.circleMarker(
+                [-34.599668, -58.398175],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.4130892750349435, "stroke": true, "weight": 3}
+            ).addTo(map_f56defd2e7c9ac0b8ab35865ecfacb89);
+        
+    
+            circle_marker_4251b9805f494540e43ec434b2894f60.bindTooltip(
+                `<div>
+                     CORDOBA AV. 2149<br>471,122 vehículos
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_0e1588b12adeab5ba441005d956db45c = L.circleMarker(
+                [-34.631321, -58.439777],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 17.050630300739307, "stroke": true, "weight": 3}
+            ).addTo(map_f56defd2e7c9ac0b8ab35865ecfacb89);
+        
+    
+            circle_marker_0e1588b12adeab5ba441005d956db45c.bindTooltip(
+                `<div>
+                     AU. 25 DE MAYO - SENTIDO PROVINCIA - PK 2+701<br>1,483,982 vehículos
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_cc1fdbcc70b1c3ef36664f4dcb34521b = L.circleMarker(
+                [-34.60505, -58.405495],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_f56defd2e7c9ac0b8ab35865ecfacb89);
+        
+    
+            circle_marker_cc1fdbcc70b1c3ef36664f4dcb34521b.bindTooltip(
+                `<div>
+                     PUEYRREDON AV. 459<br>326,695 vehículos
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_2673fdd339785aef35d1e36a48b4bde8 = L.circleMarker(
+                [-34.599232, -58.387335],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_f56defd2e7c9ac0b8ab35865ecfacb89);
+        
+    
+            circle_marker_2673fdd339785aef35d1e36a48b4bde8.bindTooltip(
+                `<div>
+                     CORDOBA AV. 1431<br>312,532 vehículos
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_852a79cedd2ef408168ed5fb3847a8b2 = L.circleMarker(
+                [-34.616551, -58.391572],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_f56defd2e7c9ac0b8ab35865ecfacb89);
+        
+    
+            circle_marker_852a79cedd2ef408168ed5fb3847a8b2.bindTooltip(
+                `<div>
+                     ENTRE RIOS AV. 678<br>165,983 vehículos
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_6347046aaa3b2bd3812a04936c58eb70 = L.circleMarker(
+                [-34.597965, -58.407164],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.2910792754772995, "stroke": true, "weight": 3}
+            ).addTo(map_f56defd2e7c9ac0b8ab35865ecfacb89);
+        
+    
+            circle_marker_6347046aaa3b2bd3812a04936c58eb70.bindTooltip(
+                `<div>
+                     CORDOBA AV. 2801<br>460,503 vehículos
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_d88763e9da48ff7a7d1db588ca481d50 = L.circleMarker(
+                [-34.637039, -58.454008],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 16.54147208241391, "stroke": true, "weight": 3}
+            ).addTo(map_f56defd2e7c9ac0b8ab35865ecfacb89);
+        
+    
+            circle_marker_d88763e9da48ff7a7d1db588ca481d50.bindTooltip(
+                `<div>
+                     AU. 25 DE MAYO - SENTIDO PROVINCIA - PK 1+261<br>1,439,668 vehículos
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_b3408375b516bb563b57f50bea6b9f62 = L.circleMarker(
+                [-34.636805, -58.522022],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.324183062107444, "stroke": true, "weight": 3}
+            ).addTo(map_f56defd2e7c9ac0b8ab35865ecfacb89);
+        
+    
+            circle_marker_b3408375b516bb563b57f50bea6b9f62.bindTooltip(
+                `<div>
+                     AU. PERITO MORENO - SENTIDO PROVINCIA - PK 0+701<br>550,418 vehículos
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_6da1b805daf8ed4edf6e92dd061fa5e3 = L.circleMarker(
+                [-34.594803, -58.494038],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_f56defd2e7c9ac0b8ab35865ecfacb89);
+        
+    
+            circle_marker_6da1b805daf8ed4edf6e92dd061fa5e3.bindTooltip(
+                `<div>
+                     BEIRO, FRANCISCO AV. 2875<br>352,717 vehículos
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_58ed4242498acd6716c45c92df83fd55 = L.circleMarker(
+                [-34.637334, -58.406358],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_f56defd2e7c9ac0b8ab35865ecfacb89);
+        
+    
+            circle_marker_58ed4242498acd6716c45c92df83fd55.bindTooltip(
+                `<div>
+                     CASEROS AV. 3020<br>212,925 vehículos
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_380d52d482fc3fead2c66ff052ff0c21 = L.circleMarker(
+                [-34.613877, -58.459429],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 19.13606027999451, "stroke": true, "weight": 3}
+            ).addTo(map_f56defd2e7c9ac0b8ab35865ecfacb89);
+        
+    
+            circle_marker_380d52d482fc3fead2c66ff052ff0c21.bindTooltip(
+                `<div>
+                     GAONA AV. 2300<br>1,665,485 vehículos
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_b98524097010ba28dbdd32416bac6139 = L.circleMarker(
+                [-34.62006, -58.3799],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.177458540556346, "stroke": true, "weight": 3}
+            ).addTo(map_f56defd2e7c9ac0b8ab35865ecfacb89);
+        
+    
+            circle_marker_b98524097010ba28dbdd32416bac6139.bindTooltip(
+                `<div>
+                     DE IRIGIOYEN, BERNARDO 1026<br>537,648 vehículos
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_3497a6f3612e7173101c07818f2f811c = L.circleMarker(
+                [-34.622096, -58.381832],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.943474291899072, "stroke": true, "weight": 3}
+            ).addTo(map_f56defd2e7c9ac0b8ab35865ecfacb89);
+        
+    
+            circle_marker_3497a6f3612e7173101c07818f2f811c.bindTooltip(
+                `<div>
+                     SAN JUAN AV. 1119<br>778,385 vehículos
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_555f1e77988c3fd89e7817993c12559e = L.circleMarker(
+                [-34.623013, -58.440541],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 13.526679562032474, "stroke": true, "weight": 3}
+            ).addTo(map_f56defd2e7c9ac0b8ab35865ecfacb89);
+        
+    
+            circle_marker_555f1e77988c3fd89e7817993c12559e.bindTooltip(
+                `<div>
+                     ALBERDI, JUAN BAUTISTA AV. 890<br>1,177,279 vehículos
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_c398063e9c4f76b7fe2a28786a821f3c = L.circleMarker(
+                [-34.621237, -58.456423],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.579301042065818, "stroke": true, "weight": 3}
+            ).addTo(map_f56defd2e7c9ac0b8ab35865ecfacb89);
+        
+    
+            circle_marker_c398063e9c4f76b7fe2a28786a821f3c.bindTooltip(
+                `<div>
+                     AVELLANEDA AV. 1825<br>1,094,825 vehículos
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_c6f3d5dabee65dd408f47bdb3fd85c6d = L.circleMarker(
+                [-34.604302, -58.408125],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.14683712141885, "stroke": true, "weight": 3}
+            ).addTo(map_f56defd2e7c9ac0b8ab35865ecfacb89);
+        
+    
+            circle_marker_c6f3d5dabee65dd408f47bdb3fd85c6d.bindTooltip(
+                `<div>
+                     CORRIENTES AV. 3022<br>1,057,186 vehículos
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_2458a68c22cac6dbac0b8e82520a7afa = L.circleMarker(
+                [-34.624996, -58.416231],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.631147536274678, "stroke": true, "weight": 3}
+            ).addTo(map_f56defd2e7c9ac0b8ab35865ecfacb89);
+        
+    
+            circle_marker_2458a68c22cac6dbac0b8e82520a7afa.bindTooltip(
+                `<div>
+                     BOEDO AV. 965<br>751,202 vehículos
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_eaf26c6f7aeff10d69fcb02953a622af = L.circleMarker(
+                [-34.599776, -58.395434],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 13.558000708919575, "stroke": true, "weight": 3}
+            ).addTo(map_f56defd2e7c9ac0b8ab35865ecfacb89);
+        
+    
+            circle_marker_eaf26c6f7aeff10d69fcb02953a622af.bindTooltip(
+                `<div>
+                     CORDOBA AV. 1980<br>1,180,005 vehículos
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_683bcc5f42e19bf56ed9ec5e6d8b58bd = L.circleMarker(
+                [-34.630203, -58.467187],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.373129535232556, "stroke": true, "weight": 3}
+            ).addTo(map_f56defd2e7c9ac0b8ab35865ecfacb89);
+        
+    
+            circle_marker_683bcc5f42e19bf56ed9ec5e6d8b58bd.bindTooltip(
+                `<div>
+                     RIVADAVIA AV. 7218<br>554,678 vehículos
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_bbfb86f7ccf17efe618491ef1fa32578 = L.circleMarker(
+                [-34.626678, -58.471328],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.0357912467390555, "stroke": true, "weight": 3}
+            ).addTo(map_f56defd2e7c9ac0b8ab35865ecfacb89);
+        
+    
+            circle_marker_bbfb86f7ccf17efe618491ef1fa32578.bindTooltip(
+                `<div>
+                     NAZCA AV. 479<br>612,352 vehículos
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_9840ecb231be03b4a5360d2cd3d038b5 = L.circleMarker(
+                [-34.594121, -58.402311],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.482952322573343, "stroke": true, "weight": 3}
+            ).addTo(map_f56defd2e7c9ac0b8ab35865ecfacb89);
+        
+    
+            circle_marker_9840ecb231be03b4a5360d2cd3d038b5.bindTooltip(
+                `<div>
+                     PUEYRREDON AV. 1418<br>738,304 vehículos
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_655378d88a5e8fb054f1951c822fee59 = L.circleMarker(
+                [-34.603736, -58.402156],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_f56defd2e7c9ac0b8ab35865ecfacb89);
+        
+    
+            circle_marker_655378d88a5e8fb054f1951c822fee59.bindTooltip(
+                `<div>
+                     LARREA 477<br>370,286 vehículos
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_8296ae02ee0841d3f082bd378489f61d = L.circleMarker(
+                [-34.575403, -58.4848],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 11.182453723465064, "stroke": true, "weight": 3}
+            ).addTo(map_f56defd2e7c9ac0b8ab35865ecfacb89);
+        
+    
+            circle_marker_8296ae02ee0841d3f082bd378489f61d.bindTooltip(
+                `<div>
+                     TRIUNVIRATO AV. 4520<br>973,252 vehículos
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_467d4cd74e5fe8d6731b16347af894d4 = L.circleMarker(
+                [-34.624262, -58.381495],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.768931283632748, "stroke": true, "weight": 3}
+            ).addTo(map_f56defd2e7c9ac0b8ab35865ecfacb89);
+        
+    
+            circle_marker_467d4cd74e5fe8d6731b16347af894d4.bindTooltip(
+                `<div>
+                     LIMA 1365<br>676,160 vehículos
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_1b6bb4cc6597e1c469bb0b2ce295f433 = L.circleMarker(
+                [-34.616769, -58.369509],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.602660918711512, "stroke": true, "weight": 3}
+            ).addTo(map_f56defd2e7c9ac0b8ab35865ecfacb89);
+        
+    
+            circle_marker_1b6bb4cc6597e1c469bb0b2ce295f433.bindTooltip(
+                `<div>
+                     PASEO COLON AV. 753<br>574,655 vehículos
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_c185e81557ea755c507d65703c3d6aa0 = L.circleMarker(
+                [-34.626842, -58.382235],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_f56defd2e7c9ac0b8ab35865ecfacb89);
+        
+    
+            circle_marker_c185e81557ea755c507d65703c3d6aa0.bindTooltip(
+                `<div>
+                     LIMA ESTE Y GARAY, JUAN DE<br>246,471 vehículos
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_99e0172f7dfe6bb23614d0c067d70041 = L.circleMarker(
+                [-34.638502, -58.373758],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.576395276090854, "stroke": true, "weight": 3}
+            ).addTo(map_f56defd2e7c9ac0b8ab35865ecfacb89);
+        
+    
+            circle_marker_99e0172f7dfe6bb23614d0c067d70041.bindTooltip(
+                `<div>
+                     SUAREZ 1635<br>572,369 vehículos
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_49dcf62ed23300d86dd437ee3053771b = L.circleMarker(
+                [-34.599002, -58.39311],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 17.38913078072497, "stroke": true, "weight": 3}
+            ).addTo(map_f56defd2e7c9ac0b8ab35865ecfacb89);
+        
+    
+            circle_marker_49dcf62ed23300d86dd437ee3053771b.bindTooltip(
+                `<div>
+                     CALLAO AV. 858<br>1,513,443 vehículos
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_f742517f0e11ffdcd13e7472d8b9927d = L.circleMarker(
+                [-34.613, -58.391646],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 16.127966302766108, "stroke": true, "weight": 3}
+            ).addTo(map_f56defd2e7c9ac0b8ab35865ecfacb89);
+        
+    
+            circle_marker_f742517f0e11ffdcd13e7472d8b9927d.bindTooltip(
+                `<div>
+                     ENTRE RIOS AV. 326<br>1,403,679 vehículos
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_5d35745fd60b8263176c4a8070923b65 = L.circleMarker(
+                [-34.607467, -58.406212],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 13.135486939851564, "stroke": true, "weight": 3}
+            ).addTo(map_f56defd2e7c9ac0b8ab35865ecfacb89);
+        
+    
+            circle_marker_5d35745fd60b8263176c4a8070923b65.bindTooltip(
+                `<div>
+                     PUEYRREDON AV. 214<br>1,143,232 vehículos
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_0abed55fc1954411d1139aff674e0ffc = L.circleMarker(
+                [-34.587105, -58.455081],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.78079218602877, "stroke": true, "weight": 3}
+            ).addTo(map_f56defd2e7c9ac0b8ab35865ecfacb89);
+        
+    
+            circle_marker_0abed55fc1954411d1139aff674e0ffc.bindTooltip(
+                `<div>
+                     LACROZE, FEDERICO AV. 4199<br>851,260 vehículos
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_ebfc500aafc536836d0d3626fbe201d7 = L.circleMarker(
+                [-34.591009, -58.391201],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 15.548249330576551, "stroke": true, "weight": 3}
+            ).addTo(map_f56defd2e7c9ac0b8ab35865ecfacb89);
+        
+    
+            circle_marker_ebfc500aafc536836d0d3626fbe201d7.bindTooltip(
+                `<div>
+                     CALLAO AV. 1588<br>1,353,224 vehículos
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_40c0762b85b1ede0cd0a36c1bd3c9b6c = L.circleMarker(
+                [-34.592379, -58.427003],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10.11646617953819, "stroke": true, "weight": 3}
+            ).addTo(map_f56defd2e7c9ac0b8ab35865ecfacb89);
+        
+    
+            circle_marker_40c0762b85b1ede0cd0a36c1bd3c9b6c.bindTooltip(
+                `<div>
+                     SCALABRINI ORTIZ, RAUL AV. 1385<br>880,475 vehículos
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_1139aa9207e9996ad742f9817cc03116 = L.circleMarker(
+                [-34.584925, -58.454309],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 17.628106765356236, "stroke": true, "weight": 3}
+            ).addTo(map_f56defd2e7c9ac0b8ab35865ecfacb89);
+        
+    
+            circle_marker_1139aa9207e9996ad742f9817cc03116.bindTooltip(
+                `<div>
+                     FOREST AV. 634<br>1,534,242 vehículos
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_e21229247d5d3ab8e71f0122fb538693 = L.circleMarker(
+                [-34.578448, -58.425858],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_f56defd2e7c9ac0b8ab35865ecfacb89);
+        
+    
+            circle_marker_e21229247d5d3ab8e71f0122fb538693.bindTooltip(
+                `<div>
+                     SANTA FE AV. 4650<br>267,465 vehículos
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_5b23a42dac2af836bd263081668fed98 = L.circleMarker(
+                [-34.607561, -58.404461],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_f56defd2e7c9ac0b8ab35865ecfacb89);
+        
+    
+            circle_marker_5b23a42dac2af836bd263081668fed98.bindTooltip(
+                `<div>
+                     PERON, JUAN DOMINGO, TTE. GENERAL 2687<br>261,658 vehículos
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_1d423e532aab6efca3b3f32ef52d40c2 = L.circleMarker(
+                [-34.571098, -58.445413],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.864696896667216, "stroke": true, "weight": 3}
+            ).addTo(map_f56defd2e7c9ac0b8ab35865ecfacb89);
+        
+    
+            circle_marker_1d423e532aab6efca3b3f32ef52d40c2.bindTooltip(
+                `<div>
+                     LACROZE, FEDERICO AV. 2462<br>597,461 vehículos
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_ed56af316bf442fde64c04a35d87921f = L.circleMarker(
+                [-34.587077, -58.50334],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_f56defd2e7c9ac0b8ab35865ecfacb89);
+        
+    
+            circle_marker_ed56af316bf442fde64c04a35d87921f.bindTooltip(
+                `<div>
+                     MOSCONI GENERAL AV. 3000<br>289,583 vehículos
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_fe1e88d2f9eae5f3b9623d084184e7e3 = L.circleMarker(
+                [-34.618047, -58.43608],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.7134666569386505, "stroke": true, "weight": 3}
+            ).addTo(map_f56defd2e7c9ac0b8ab35865ecfacb89);
+        
+    
+            circle_marker_fe1e88d2f9eae5f3b9623d084184e7e3.bindTooltip(
+                `<div>
+                     RIVADAVIA AV. 4987<br>497,265 vehículos
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_304dc61a5df2bc184242d48a3a37c196 = L.circleMarker(
+                [-34.611723, -58.381872],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.78091340323334, "stroke": true, "weight": 3}
+            ).addTo(map_f56defd2e7c9ac0b8ab35865ecfacb89);
+        
+    
+            circle_marker_304dc61a5df2bc184242d48a3a37c196.bindTooltip(
+                `<div>
+                     LIMA 281<br>590,169 vehículos
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_b3d30d877386e687f0df7be4e0560d08 = L.circleMarker(
+                [-34.587651, -58.396838],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.386067030241682, "stroke": true, "weight": 3}
+            ).addTo(map_f56defd2e7c9ac0b8ab35865ecfacb89);
+        
+    
+            circle_marker_b3d30d877386e687f0df7be4e0560d08.bindTooltip(
+                `<div>
+                     LAS HERAS GENERAL AV. 2289<br>555,804 vehículos
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_f75851fe9cb10110ac25b3d5e6507387 = L.circleMarker(
+                [-34.6262, -58.382189],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_f56defd2e7c9ac0b8ab35865ecfacb89);
+        
+    
+            circle_marker_f75851fe9cb10110ac25b3d5e6507387.bindTooltip(
+                `<div>
+                     LIMA OESTE 1524<br>101,365 vehículos
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_f005511adf48b318df4fad4aafb2a60a = L.circleMarker(
+                [-34.654886, -58.417658],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.651433321632905, "stroke": true, "weight": 3}
+            ).addTo(map_f56defd2e7c9ac0b8ab35865ecfacb89);
+        
+    
+            circle_marker_f005511adf48b318df4fad4aafb2a60a.bindTooltip(
+                `<div>
+                     RABANAL, FRANCISCO, INTENDENTE AV. 1323<br>491,866 vehículos
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_d9b45c5ffac5258cb149dd932baac43b = L.circleMarker(
+                [-34.594591, -58.429776],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20, "stroke": true, "weight": 3}
+            ).addTo(map_f56defd2e7c9ac0b8ab35865ecfacb89);
+        
+    
+            circle_marker_d9b45c5ffac5258cb149dd932baac43b.bindTooltip(
+                `<div>
+                     CORDOBA AV. 4570<br>1,740,677 vehículos
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_152a1c109e0ca79d596080f1620f2c7d = L.circleMarker(
+                [-34.610013, -58.405518],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.337537636218551, "stroke": true, "weight": 3}
+            ).addTo(map_f56defd2e7c9ac0b8ab35865ecfacb89);
+        
+    
+            circle_marker_152a1c109e0ca79d596080f1620f2c7d.bindTooltip(
+                `<div>
+                     RIVADAVIA AV. 2775<br>725,648 vehículos
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_d26e1d0e87fef276801beaacf8bba4e6 = L.circleMarker(
+                [-34.594047, -58.403884],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.872335878511636, "stroke": true, "weight": 3}
+            ).addTo(map_f56defd2e7c9ac0b8ab35865ecfacb89);
+        
+    
+            circle_marker_d26e1d0e87fef276801beaacf8bba4e6.bindTooltip(
+                `<div>
+                     SANTA FE AV. 2622<br>511,092 vehículos
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_0e947e18b1b73d45b5c4182d908532af = L.circleMarker(
+                [-34.615436, -58.411416],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10.578332453407494, "stroke": true, "weight": 3}
+            ).addTo(map_f56defd2e7c9ac0b8ab35865ecfacb89);
+        
+    
+            circle_marker_0e947e18b1b73d45b5c4182d908532af.bindTooltip(
+                `<div>
+                     BELGRANO AV. 3218<br>920,673 vehículos
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_7292d9d9e7ba315df0e48c9e9659ccee = L.circleMarker(
+                [-34.618449, -58.395712],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10.035244907584808, "stroke": true, "weight": 3}
+            ).addTo(map_f56defd2e7c9ac0b8ab35865ecfacb89);
+        
+    
+            circle_marker_7292d9d9e7ba315df0e48c9e9659ccee.bindTooltip(
+                `<div>
+                     INDEPENDENCIA AV. 2086<br>873,406 vehículos
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_ae41f6aa096f4c4ff8d4ddb0a9ffeaa7 = L.circleMarker(
+                [-34.601595, -58.370691],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_f56defd2e7c9ac0b8ab35865ecfacb89);
+        
+    
+            circle_marker_ae41f6aa096f4c4ff8d4ddb0a9ffeaa7.bindTooltip(
+                `<div>
+                     ALEM, LEANDRO N. AV. 518<br>338,904 vehículos
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_c98a2347097470abd9172479765b1f26 = L.circleMarker(
+                [-34.630911, -58.469991],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_f56defd2e7c9ac0b8ab35865ecfacb89);
+        
+    
+            circle_marker_c98a2347097470abd9172479765b1f26.bindTooltip(
+                `<div>
+                     RIVADAVIA AV. 7420<br>394,220 vehículos
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_f636c7e7202ac8a06b605a27a052b3f9 = L.circleMarker(
+                [-34.59969, -58.439127],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 17.9554736461733, "stroke": true, "weight": 3}
+            ).addTo(map_f56defd2e7c9ac0b8ab35865ecfacb89);
+        
+    
+            circle_marker_f636c7e7202ac8a06b605a27a052b3f9.bindTooltip(
+                `<div>
+                     CORRIENTES AV. 5220<br>1,562,734 vehículos
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_cd4ab942a563f9fda530b9bc01d2b7d8 = L.circleMarker(
+                [-34.559083, -58.449507],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_f56defd2e7c9ac0b8ab35865ecfacb89);
+        
+    
+            circle_marker_cd4ab942a563f9fda530b9bc01d2b7d8.bindTooltip(
+                `<div>
+                     VERTIZ VIRREY AV. 2010<br>385,700 vehículos
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_abb957824b8930f7a228ee2c02cf69c7 = L.circleMarker(
+                [-34.655973, -58.438057],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_f56defd2e7c9ac0b8ab35865ecfacb89);
+        
+    
+            circle_marker_abb957824b8930f7a228ee2c02cf69c7.bindTooltip(
+                `<div>
+                     VARELA AV. 2779<br>137,303 vehículos
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_0cb24fef2793d38a55c7ab23fd06ec1e = L.circleMarker(
+                [-34.639436, -58.511786],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_f56defd2e7c9ac0b8ab35865ecfacb89);
+        
+    
+            circle_marker_0cb24fef2793d38a55c7ab23fd06ec1e.bindTooltip(
+                `<div>
+                     RIVADAVIA AV. 10524<br>380,738 vehículos
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_2729e73ce278dcebec360c9f78e2c811 = L.circleMarker(
+                [-34.605652, -58.454414],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.992020346106717, "stroke": true, "weight": 3}
+            ).addTo(map_f56defd2e7c9ac0b8ab35865ecfacb89);
+        
+    
+            circle_marker_2729e73ce278dcebec360c9f78e2c811.bindTooltip(
+                `<div>
+                     SAN MARTIN AV. 1844<br>869,644 vehículos
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_f58f1bbc7ec3cb75cf3f89a5e2652e8f = L.circleMarker(
+                [-34.591075, -58.448402],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 11.858167827804929, "stroke": true, "weight": 3}
+            ).addTo(map_f56defd2e7c9ac0b8ab35865ecfacb89);
+        
+    
+            circle_marker_f58f1bbc7ec3cb75cf3f89a5e2652e8f.bindTooltip(
+                `<div>
+                     CORRIENTES AV. 6210<br>1,032,062 vehículos
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_df30ce4f100938258d44cbd2b1e4b9a8 = L.circleMarker(
+                [-34.637596, -58.487032],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_f56defd2e7c9ac0b8ab35865ecfacb89);
+        
+    
+            circle_marker_df30ce4f100938258d44cbd2b1e4b9a8.bindTooltip(
+                `<div>
+                     OLIVERA AV. 187<br>257,276 vehículos
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_2d4cb7ef815cd5f06a5d8b556f5e186b = L.circleMarker(
+                [-34.544242, -58.86039],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.473839201643958, "stroke": true, "weight": 3}
+            ).addTo(map_f56defd2e7c9ac0b8ab35865ecfacb89);
+        
+    
+            circle_marker_2d4cb7ef815cd5f06a5d8b556f5e186b.bindTooltip(
+                `<div>
+                     VEDIA 3438<br>650,477 vehículos
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_06ff51c98ca98a4672e8be7d379e6caf = L.circleMarker(
+                [-34.61249, -58.370911],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.890276599277179, "stroke": true, "weight": 3}
+            ).addTo(map_f56defd2e7c9ac0b8ab35865ecfacb89);
+        
+    
+            circle_marker_06ff51c98ca98a4672e8be7d379e6caf.bindTooltip(
+                `<div>
+                     BELGRANO AV. 324<br>773,755 vehículos
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_5210573f5ed4a82250675f0147caa8be = L.circleMarker(
+                [-34.62777, -58.459176],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_f56defd2e7c9ac0b8ab35865ecfacb89);
+        
+    
+            circle_marker_5210573f5ed4a82250675f0147caa8be.bindTooltip(
+                `<div>
+                     RIVADAVIA AV. 6626<br>307,517 vehículos
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_689cb02d3150a2387605499265e46257 = L.circleMarker(
+                [-34.629623, -58.390787],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.98858490116202, "stroke": true, "weight": 3}
+            ).addTo(map_f56defd2e7c9ac0b8ab35865ecfacb89);
+        
+    
+            circle_marker_689cb02d3150a2387605499265e46257.bindTooltip(
+                `<div>
+                     ENTRE RIOS AV. 1818<br>869,345 vehículos
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_27260a14c69ea0c6a85e2fe7859af163 = L.circleMarker(
+                [-34.594989, -58.428774],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.939195496924471, "stroke": true, "weight": 3}
+            ).addTo(map_f56defd2e7c9ac0b8ab35865ecfacb89);
+        
+    
+            circle_marker_27260a14c69ea0c6a85e2fe7859af163.bindTooltip(
+                `<div>
+                     CORDOBA AV. 4471<br>1,126,148 vehículos
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_e89267370e23b375f6244b2dce6ada58 = L.circleMarker(
+                [-34.610364, -58.466338],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.3288232107392695, "stroke": true, "weight": 3}
+            ).addTo(map_f56defd2e7c9ac0b8ab35865ecfacb89);
+        
+    
+            circle_marker_e89267370e23b375f6244b2dce6ada58.bindTooltip(
+                `<div>
+                     JUSTO, JUAN B. AV. 4781<br>463,788 vehículos
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_8b945c6506c0a2227ee93891b6963912 = L.circleMarker(
+                [-34.612207, -58.368952],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_f56defd2e7c9ac0b8ab35865ecfacb89);
+        
+    
+            circle_marker_8b945c6506c0a2227ee93891b6963912.bindTooltip(
+                `<div>
+                     PASEO COLON AV. 400<br>410,606 vehículos
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_05e00e0f1f4df35b5d82eddbbf6dc069 = L.circleMarker(
+                [-34.560704, -58.456328],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_f56defd2e7c9ac0b8ab35865ecfacb89);
+        
+    
+            circle_marker_05e00e0f1f4df35b5d82eddbbf6dc069.bindTooltip(
+                `<div>
+                     VUELTA DE OBLIGADO 2179<br>156,771 vehículos
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_470b7f514d640c8c8c5c827b6fdacfa2 = L.circleMarker(
+                [-34.627139, -58.390037],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.057786137232814, "stroke": true, "weight": 3}
+            ).addTo(map_f56defd2e7c9ac0b8ab35865ecfacb89);
+        
+    
+            circle_marker_470b7f514d640c8c8c5c827b6fdacfa2.bindTooltip(
+                `<div>
+                     GARAY, JUAN DE AV. 1769<br>788,334 vehículos
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_d79d1d81902b3af71d1258efb3371f9d = L.circleMarker(
+                [-34.646401, -58.373211],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_f56defd2e7c9ac0b8ab35865ecfacb89);
+        
+    
+            circle_marker_d79d1d81902b3af71d1258efb3371f9d.bindTooltip(
+                `<div>
+                     MONTES DE OCA, MANUEL AV. 1685<br>389,935 vehículos
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_5fa3c55d4353c6f195b57d32d6fe29f9 = L.circleMarker(
+                [-34.637578, -58.499769],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.382577583319593, "stroke": true, "weight": 3}
+            ).addTo(map_f56defd2e7c9ac0b8ab35865ecfacb89);
+        
+    
+            circle_marker_5fa3c55d4353c6f195b57d32d6fe29f9.bindTooltip(
+                `<div>
+                     RIVADAVIA AV. 9618<br>729,568 vehículos
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_47a85dbb0904a38a1e9380705d1668da = L.circleMarker(
+                [-34.646059, -58.520368],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_f56defd2e7c9ac0b8ab35865ecfacb89);
+        
+    
+            circle_marker_47a85dbb0904a38a1e9380705d1668da.bindTooltip(
+                `<div>
+                     DE LA TORRE, LISANDRO 663<br>244,757 vehículos
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_409b270292e16133d25d52beef47ffdc = L.circleMarker(
+                [-34.626563, -58.471929],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_f56defd2e7c9ac0b8ab35865ecfacb89);
+        
+    
+            circle_marker_409b270292e16133d25d52beef47ffdc.bindTooltip(
+                `<div>
+                     AVELLANEDA AV. 2924<br>416,986 vehículos
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_dbff886d69c4584790545d13755b6f20 = L.circleMarker(
+                [-34.55931, -58.445603],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 14.378313725062146, "stroke": true, "weight": 3}
+            ).addTo(map_f56defd2e7c9ac0b8ab35865ecfacb89);
+        
+    
+            circle_marker_dbff886d69c4584790545d13755b6f20.bindTooltip(
+                `<div>
+                     DEL LIBERTADOR AV. 5722<br>1,251,400 vehículos
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_8b610fe8be1c2b5c960362626c027615 = L.circleMarker(
+                [-34.618226, -58.391307],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.471196551686498, "stroke": true, "weight": 3}
+            ).addTo(map_f56defd2e7c9ac0b8ab35865ecfacb89);
+        
+    
+            circle_marker_8b610fe8be1c2b5c960362626c027615.bindTooltip(
+                `<div>
+                     INDEPENDENCIA AV. 1784<br>650,247 vehículos
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_9c56639591080129fd44e1dc6837766c = L.circleMarker(
+                [-34.689402, -58.460539],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_f56defd2e7c9ac0b8ab35865ecfacb89);
+        
+    
+            circle_marker_9c56639591080129fd44e1dc6837766c.bindTooltip(
+                `<div>
+                     ROCA, CNEL. AV. 5870<br>229,133 vehículos
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+</script>
+</html>
